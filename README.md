@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Abhinay!
 
-<!--
-**kasojuabhinay270-cmd/kasojuabhinay270-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+## 👀 Profile Visitors
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Profile Views](https://komarev.com/ghpvc/?username=kasojuabhinay270-cmd&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge)
+
+## 🚀 My Skills
+- C
+- HTML
+- CSS
+- Python
+
+## 📊 GitHub Profile
+Thanks for visiting my profile!
